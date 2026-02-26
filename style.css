@@ -1,0 +1,427 @@
+/* body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #667eea;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: bold;
+} */
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Glass Card */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    width: 380px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    color: white;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+    font-weight: 600;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Input */
+.input-box label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+input {
+    margin-top: 10px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Calculate Button */
+button:first-of-type {
+    background: white;
+    color: #764ba2;
+}
+
+button:first-of-type:hover {
+    background: #f3f3f3;
+    transform: scale(1.05);
+}
+
+/* Reset Button */
+.reset-btn {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: white;
+    color: #764ba2;
+    transform: scale(1.05);
+}
+
+/* Result Box */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    min-height: 40px;
+    transition: 0.3s;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Smooth background transition */
+body {
+    transition: background 0.8s ease-in-out;
+}
+
+/* Zodiac Background Themes */
+
+.aries { background: linear-gradient(135deg, #ff416c, #ff4b2b); }
+.taurus { background: linear-gradient(135deg, #e592f1, #ef38cd); }
+.gemini { background: linear-gradient(135deg, #f7971e, #ffd200); }
+.cancer { background: linear-gradient(135deg, #396afc, #2948ff); }
+.leo { background: linear-gradient(135deg, #f12711, #f5af19); }
+.virgo { background: linear-gradient(135deg, #56ab2f, #a8e063); }
+.libra { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
+.scorpio { background: linear-gradient(135deg, #41295a, #2f0743); }
+.sagittarius { background: linear-gradient(135deg, #ff8008, #ffc837); }
+.capricorn { background: linear-gradient(135deg, #232526, #414345); }
+.aquarius { background: linear-gradient(135deg, #2193b0, #6dd5ed); }
+.pisces { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+
+
+/* Space Mode Background
+.space-mode {
+    background: radial-gradient(circle at 20% 20%, #1a1a2e, #000000);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Stars effect */
+/* .space-mode::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    opacity: 0.4;
+    animation: moveStars 60s linear infinite;
+}
+
+/* Star animation */
+/* @keyframes moveStars {
+    from { transform: translate(0, 0); }
+    to { transform: translate(-500px, -500px); }
+}
+
+/* Space Button Style */
+/* .space-btn {
+    background: #111827;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.space-btn:hover {
+    background: #2563eb;
+} */ 
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #6dd5ed;
+}
+
+/* Space Toggle Button */
+.space-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.space-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Prevent content hiding under navbar */
+body {
+    padding-top: 80px;
+}
+
+.space-mode {
+    background: radial-gradient(circle at 20% 20%, #0f2027, #000000);
+    transition: background 0.5s ease;
+}
+
+/* Space Mode Background */
+.space-mode {
+    background: #000;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Stars Layer */
+.space-mode::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 2px, transparent 2px);
+    background-size: 100px 100px, 150px 150px, 200px 200px;
+    background-position: 0 0, 50px 50px, 100px 100px;
+    animation: moveStars 60s linear infinite;
+    z-index: -1;
+}
+
+/* Star Animation */
+@keyframes moveStars {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-500px);
+    }
+}
+
+/* ===== FULL WIDTH SOLAR SYSTEM ===== */
+
+.planet-page {
+    background: black;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Universe full screen */
+.universe {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Stars */
+.universe::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 2px, transparent 2px);
+    background-size: 80px 80px, 150px 150px;
+    opacity: 0.5;
+}
+
+/* SUN LEFT SIDE */
+/* SUN */
+.sun {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, #ffcc00, #ff6600);
+    border-radius: 50%;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    box-shadow: 0 0 100px #ff9900;
+}
+
+/* Base Orbit */
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform-origin: left center;
+}
+
+/* Base Planet */
+.planet {
+    position: absolute;
+    border-radius: 50%;
+}
+
+/* ========== PLANETS WITH BIGGER ORBITS & SLOW SPEED ========== */
+
+/* Mercury */
+.mercury-orbit { width: 300px; height: 300px; margin-top: -150px; animation: rotate 60s linear infinite; }
+.mercury { width: 8px; height: 8px; background: gray; left: 300px; top: 50%; }
+
+/* Venus */
+.venus-orbit { width: 400px; height: 400px; margin-top: -200px; animation: rotate 90s linear infinite; }
+.venus { width: 12px; height: 12px; background: orange; left: 400px; top: 50%; }
+
+/* Earth */
+.earth-orbit { width: 520px; height: 520px; margin-top: -260px; animation: rotate 120s linear infinite; }
+.earth { width: 14px; height: 14px; background: #00aaff; left: 520px; top: 50%; }
+
+/* Mars */
+.mars-orbit { width: 650px; height: 650px; margin-top: -325px; animation: rotate 150s linear infinite; }
+.mars { width: 10px; height: 10px; background: red; left: 650px; top: 50%; }
+
+/* Jupiter */
+.jupiter-orbit { width: 850px; height: 850px; margin-top: -425px; animation: rotate 200s linear infinite; }
+.jupiter { width: 22px; height: 22px; background: #d2b48c; left: 850px; top: 50%; }
+
+/* Saturn */
+.saturn-orbit { width: 1050px; height: 1050px; margin-top: -525px; animation: rotate 240s linear infinite; }
+.saturn { width: 20px; height: 20px; background: #deb887; left: 1050px; top: 50%; }
+
+/* Uranus */
+.uranus-orbit { width: 1250px; height: 1250px; margin-top: -625px; animation: rotate 300s linear infinite; }
+.uranus { width: 16px; height: 16px; background: #7fffd4; left: 1250px; top: 50%; }
+
+/* Neptune */
+.neptune-orbit { width: 1450px; height: 1450px; margin-top: -725px; animation: rotate 350s linear infinite; }
+.neptune { width: 16px; height: 16px; background: #4169e1; left: 1450px; top: 50%; }
+
+/* Pluto */
+.pluto-orbit { width: 1650px; height: 1650px; margin-top: -825px; animation: rotate 400s linear infinite; }
+.pluto { width: 6px; height: 6px; background: white; left: 1650px; top: 50%; }
+
+/* Rotation */
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
